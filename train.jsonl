@@ -1,0 +1,20 @@
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "Artificial intelligence is transforming industries and research."}
+{"text": "Hugging Face provides tools that make working with NLP models simple."}
+{"text": "PyTorch is a flexible deep learning framework used by researchers and engineers."}
+{"text": "Fine-tuning a language model requires curated and domain-relevant text."}
+{"text": "Data quality matters more than dataset size for many fine-tuning tasks."}
+{"text": "Small experiments help you iterate quickly before scaling up to larger datasets."}
+{"text": "Always keep a held-out validation set to detect overfitting during training."}
+{"text": "Tokenization converts raw text into integer ids a model can understand."}
+{"text": "Concatenate short documents then split into fixed-length blocks for efficient training."}
+{"text": "Use mixed precision (fp16) on compatible GPUs to speed up training and reduce memory."}
+{"text": "Gradient accumulation allows simulating larger batch sizes with limited GPU memory."}
+{"text": "Save checkpoints frequently so you can resume training after interruptions."}
+{"text": "Use a learning rate scheduler and warmup steps to stabilize early training."}
+{"text": "Evaluate periodically and compute perplexity to measure language model fit."}
+{"text": "Consider parameter-efficient fine-tuning (LoRA/PEFT) for very large models."}
+{"text": "Test the trained model on domain-specific prompts to validate usefulness."}
+{"text": "Clean noisy text: remove control characters, fix encoding issues, and normalize whitespace."}
+{"text": "Preserve important domain-specific tokens (product names, acronyms) during preprocessing."}
+{"text": "Document your preprocessing steps to ensure reproducibility."}

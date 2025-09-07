@@ -1,0 +1,4 @@
+{"text": "Machine learning models need careful hyperparameter tuning."}
+{"text": "Evaluation on a held-out set prevents overfitting."}
+{"text": "Smaller, high-quality datasets can outperform noisy large datasets."}
+{"text": "Use checkpoints to roll back to earlier model states if needed."}

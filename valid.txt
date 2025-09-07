@@ -1,0 +1,4 @@
+Machine learning models need careful hyperparameter tuning.
+Evaluation on a held-out set prevents overfitting.
+Smaller, high-quality datasets can outperform noisy large datasets.
+Use checkpoints to roll back to earlier model states if needed.
